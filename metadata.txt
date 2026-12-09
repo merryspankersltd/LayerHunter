@@ -1,0 +1,14 @@
+[general]
+name=Layer Hunter
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Cherche des couches dans un dossier (shp, gpkg, parquet, xlsx, json...) par nom, format et type de géométrie
+version=0.1.0
+author=Vous
+email=you@example.com
+about=Parcourt récursivement un dossier, déplie les fichiers multi-couches (GPKG, XLSX, GDB...) et liste les couches filtrables par nom, format et géométrie (point/ligne/polygone/sans géométrie).
+tracker=https://example.com/issues
+repository=https://example.com/repo
+tags=search,layers,gpkg,parquet,shapefile,catalog
+experimental=True
